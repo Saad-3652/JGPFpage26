@@ -316187,8 +316187,8 @@ function createRunScene(runScene) {
 var CanvasName = "renderCanvas";
 var canvas = document.createElement("canvas");
 canvas.id = CanvasName;
-canvas.width = 800;
-canvas.height = 400;
+canvas.width = 1600;
+canvas.height = 1200;
 canvas.classList.add("background-canvas");
 document.body.style.display = "flex";
 document.body.style.justifyContent = "center";
