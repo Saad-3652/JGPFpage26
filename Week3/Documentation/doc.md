@@ -157,3 +157,19 @@ scene.registerBeforeRender(() => {
 
 This code animates the crystal scene continuously. It uses a timer to make the main crystal slowly rotate and move up and down, creating a floating effect. The two rings rotate at different speeds and angles to make the scene more dynamic. The smaller crystals also rotate and move up and down at different heights, making the entire scene look better and more interactable.
 #
+
+# Sources: 
+
+Element 5:
+
+- The small floating crystals were generated using ChatGPT - the code was restructured and changes were made after it was implemented.
+- ChatGPT was also used to convert it to a concise file structure so that it could deployed to a standard web server because of some problems I faced when compiling it the other way. The code used in the terminal:
+```typescript
+bun build ./index.html --outdir ./dist --minify 
+```
+#
+
+Web Page:
+
+- The websites main structure was made using a YouTube Video by Cyber Warrior, most of the code elements were taken from the video and implemented into the html file: https://www.youtube.com/playlist?list=PLejKBGxF74J4ULIvBl0zYIc6LkpJxQuR7
+
