@@ -171,5 +171,5 @@ bun build ./index.html --outdir ./dist --minify
 
 Web Page:
 
-- The websites main structure was made using a YouTube Video by Cyber Warrior, most of the code elements were taken from the video and implemented into the html file: https://www.youtube.com/playlist?list=PLejKBGxF74J4ULIvBl0zYIc6LkpJxQuR7
+- The websites main structure was made using a YouTube Video by Coding is soo easyy, most of the code elements were taken from the video and implemented into the html file: https://youtu.be/dP2IuOhBPxg?si=3tJ0nmZClaqZX9VS
 
